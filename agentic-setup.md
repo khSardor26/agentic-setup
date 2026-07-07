@@ -15,7 +15,9 @@ Each sub-agent runs in its own isolated context, returns structured
 JSON to the coordinator (not free-form text).
 
 Triage agent: Classifies incoming customer support tickets by category and urgency, and routes them.
+
 Research agent: Gathers all context needed to resolve a ticket, once it's been triaged.
+
 Drafting agent: Writes the final customer-facing reply, using triage + research output.
 
 ---
